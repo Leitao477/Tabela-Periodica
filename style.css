@@ -1,0 +1,62 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+div { text-align: left;
+
+}
+table{
+    margin: auto;
+    width: 90%;
+    height: 97vh;
+    margin-top: 2vh;
+}
+    
+
+
+.borda {
+    text-align: center;
+    border: solid;
+}
+td {height: 7vh;
+    width: 5%;
+
+}
+#verde {
+    background-color: #b6d56b;
+}
+#amarelo{
+    background-color: #efe55e;
+}
+#laranja{
+    background-color: #f4ca62;
+}
+#rosa{
+    background-color: #f2b0b1;
+}
+#azulcinza{
+    background-color: #a3c6d1;
+}
+#azulmar{
+    background-color: #71c4ba;
+}
+#azul{
+    background-color: #6baedb;
+}
+#azulclaro{
+    background-color: #94d8db;
+}
+#azulclarin{
+    background-color: #abdff2;
+}
+#rosachoque{
+    background-color: #e1c0db;
+}
+#legenda {
+    width: 80%;
+    height: 7vh;
+    margin-bottom: 2vh;
+}
+img { vertical-align: middle;}
